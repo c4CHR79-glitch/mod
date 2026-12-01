@@ -44,13 +44,13 @@ public class Rx7Entity extends Entity {
 
     public void toggleWipers() {
         dataTracker.set(WIPERS, !areWipersOn());
-        getWorld().playSound(null, getX(), getY(), getZ(), SoundEvents.BLOCK_NOTE_BLOCK_HAT,
+        getWorld().playSound(null, getX(), getY(), getZ(), SoundEvents.BLOCK_NOTE_BLOCK_HAT.value(),
                 SoundCategory.NEUTRAL, 0.35f, 0.7f);
         wiperSoundCooldown = 8;
     }
 
     public void honk() {
-        getWorld().playSound(null, getX(), getY(), getZ(), SoundEvents.ITEM_GOAT_HORN_SOUND_0,
+        getWorld().playSound(null, getX(), getY(), getZ(), SoundEvents.ENTITY_GOAT_AMBIENT.value(),
                 SoundCategory.NEUTRAL, 1.4f, 1.0f);
     }
 
@@ -95,7 +95,7 @@ public class Rx7Entity extends Entity {
         if (getWorld().isClient) return;
         if (wiperSoundCooldown > 0) wiperSoundCooldown--;
         if (areWipersOn() && wiperSoundCooldown == 0) {
-            getWorld().playSound(null, getX(), getY(), getZ(), SoundEvents.BLOCK_NOTE_BLOCK_HAT,
+            getWorld().playSound(null, getX(), getY(), getZ(), SoundEvents.BLOCK_NOTE_BLOCK_HAT.value(),
                     SoundCategory.NEUTRAL, 0.12f, 0.55f);
             wiperSoundCooldown = 16;
         }
