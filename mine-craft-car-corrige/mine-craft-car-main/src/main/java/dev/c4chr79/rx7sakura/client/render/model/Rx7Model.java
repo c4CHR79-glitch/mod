@@ -3,7 +3,7 @@ package dev.c4chr79.rx7sakura.client.render.model;
 import dev.c4chr79.rx7sakura.Rx7SakuraMod;
 import dev.c4chr79.rx7sakura.entity.Rx7Entity;
 import net.minecraft.client.model.Dilation;
-import net.minecraft.client.model.EntityModel;
+import net.minecraft.client.render.entity.model.EntityModel;
 import net.minecraft.client.model.ModelData;
 import net.minecraft.client.model.ModelPart;
 import net.minecraft.client.model.ModelPartBuilder;
