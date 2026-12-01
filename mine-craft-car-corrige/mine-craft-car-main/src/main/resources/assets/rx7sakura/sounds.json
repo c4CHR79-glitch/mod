@@ -1,0 +1,12 @@
+{
+  "sounds": {
+    "rx7_engine": {
+      "sounds": [
+        {
+          "name": "rx7sakura:engine/deep-car-engine-rumble-c6ad3a0b",
+          "stream": false
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "DMD",
+    "Q R"
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "D": { "item": "minecraft:black_dye" },
+    "M": { "item": "minecraft:minecart" },
+    "Q": { "item": "minecraft:white_concrete" },
+    "R": { "item": "minecraft:redstone" }
+  },
+  "result": {
+    "item": "rx7sakura:rx7_spawn_egg",
+    "count": 1
+  }
+}

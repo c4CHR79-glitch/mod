@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "rx7sakura",
+  "version": "${version}",
+  "name": "RX-7 FC Sakura",
+  "description": "Une voiture inspirée de la Mazda RX-7 FC : carrosserie blanche, kit large et décoration sakura.",
+  "authors": ["c4CHR79-glitch"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.c4chr79.rx7sakura.Rx7SakuraMod"],
+    "client": ["dev.c4chr79.rx7sakura.client.Rx7SakuraClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
