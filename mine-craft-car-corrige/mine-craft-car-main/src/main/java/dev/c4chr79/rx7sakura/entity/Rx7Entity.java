@@ -50,7 +50,7 @@ public class Rx7Entity extends Entity {
     }
 
     public void honk() {
-        getWorld().playSound(null, getX(), getY(), getZ(), SoundEvents.ENTITY_GOAT_AMBIENT.value(),
+        getWorld().playSound(null, getX(), getY(), getZ(), SoundEvents.ENTITY_GOAT_AMBIENT,
                 SoundCategory.NEUTRAL, 1.4f, 1.0f);
     }
 
