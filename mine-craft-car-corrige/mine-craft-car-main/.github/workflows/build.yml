@@ -1,31 +1,38 @@
 
-name: Build Minecraft Mod
+name: Build RX7 Sakura Mod
 
 on:
   workflow_dispatch:
   push:
     paths:
       - 'mine-craft-car-corrige/mine-craft-car-main/**'
+      - '.github/workflows/build.yml'
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
 
-      - uses: actions/setup-java@v4
+    steps:
+      - name: Get source code
+        uses: actions/checkout@v4
+
+      - name: Install Java 17
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '17'
 
-      - uses: gradle/actions/setup-gradle@v4
+      - name: Install Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
 
-      - name: Build mod
+      - name: Compile mod
         working-directory: mine-craft-car-corrige/mine-craft-car-main
-        run: gradle build
+        run: gradle build --no-daemon
 
-      - name: Upload JAR
+      - name: Save JAR
         uses: actions/upload-artifact@v4
         with:
-          name: rx7-sakura-mod
+          name: RX7-Sakura-MOD
           path: mine-craft-car-corrige/mine-craft-car-main/build/libs/*.jar
