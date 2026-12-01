@@ -1,6 +1,6 @@
 package dev.c4chr79.rx7sakura.entity;
 
-import net.minecraft.entity.DataTracker;
+import net.minecraft.entity.data.DataTracker;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityType;
 import net.minecraft.entity.MovementType;
